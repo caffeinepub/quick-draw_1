@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Rye&family=Playfair+Display:wght@400;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.25rem;
+    --background: 0.12 0.03 55;
+    --foreground: 0.92 0.04 85;
+    --card: 0.16 0.04 50;
+    --card-foreground: 0.92 0.04 85;
+    --popover: 0.18 0.03 50;
+    --popover-foreground: 0.92 0.04 85;
+    --primary: 0.72 0.12 75;
+    --primary-foreground: 0.12 0.03 55;
+    --secondary: 0.45 0.13 38;
+    --secondary-foreground: 0.95 0.02 85;
+    --muted: 0.22 0.04 50;
+    --muted-foreground: 0.62 0.06 75;
+    --accent: 0.85 0.18 90;
+    --accent-foreground: 0.12 0.03 55;
+    --destructive: 0.55 0.2 27;
+    --destructive-foreground: 0.98 0 0;
+    --border: 0.32 0.07 60;
+    --input: 0.22 0.04 55;
+    --ring: 0.72 0.12 75;
+    --chart-1: 0.72 0.12 75;
+    --chart-2: 0.55 0.15 38;
+    --chart-3: 0.85 0.18 85;
+    --chart-4: 0.45 0.13 38;
+    --chart-5: 0.65 0.1 65;
+    --sidebar: 0.14 0.03 50;
+    --sidebar-foreground: 0.92 0.04 85;
+    --sidebar-primary: 0.72 0.12 75;
+    --sidebar-primary-foreground: 0.12 0.03 55;
+    --sidebar-accent: 0.22 0.04 50;
+    --sidebar-accent-foreground: 0.92 0.04 85;
+    --sidebar-border: 0.32 0.07 60;
+    --sidebar-ring: 0.72 0.12 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Rye", "Playfair Display", serif;
+  }
+}
+
+.font-western {
+  font-family: "Rye", "Playfair Display", serif;
+}
+
+.btn-western {
+  font-family: "Rye", "Playfair Display", serif;
+  letter-spacing: 0.1em;
+  border: 3px solid;
+  position: relative;
+  transition: all 0.15s ease;
+}
+
+.btn-western::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: 1px solid currentColor;
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.btn-western:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 20px currentColor;
+}
+
+.btn-western:active {
+  transform: scale(0.97);
+}
+
+.text-glow-yellow {
+  text-shadow: 0 0 20px #ffff00, 0 0 40px #ff8800;
+}
+
+.text-glow-sand {
+  text-shadow: 0 0 15px #d4a852, 0 0 30px #d4a852;
+}
+
+.panel-western {
+  background: linear-gradient(
+    135deg,
+    rgba(26, 8, 0, 0.95) 0%,
+    rgba(40, 16, 4, 0.95) 100%
+  );
+  border: 2px solid #d4a852;
+  box-shadow: inset 0 0 30px rgba(212, 168, 82, 0.1), 0 0 30px
+    rgba(0, 0, 0, 0.8);
+  position: relative;
+}
+
+.panel-western::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(212, 168, 82, 0.3);
+  pointer-events: none;
+}
